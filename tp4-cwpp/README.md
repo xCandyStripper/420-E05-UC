@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Nom** | [à compléter] |
+| **Nom** | Yaser ELBOUBERRI |
 | **Date de réalisation du laboratoire** | 27 novembre 2026 |
 | **Date de remise** | 3 décembre 2026 |
 | **Environnement** | Abonnement « Azure subscription 1 » (Collège Universel), région Canada Central |
